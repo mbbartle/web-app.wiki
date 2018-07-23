@@ -19,7 +19,9 @@ Timer
 ​
 ## Routes
 get `/home page`
+
 get and post `/schedule/:id`
+
 get and post `/schedule/:id/task/:id`
 
 ​
