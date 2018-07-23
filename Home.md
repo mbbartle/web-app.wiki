@@ -1,21 +1,24 @@
-Welcome to the web-app wiki!# My Web App Name is bumble
-[bumble is a website that can help you get paid to Complete Small Jobs and Tasks in you community for small money.
-​
+Welcome to the web-app wiki!# My Web App Name is x
+x is a web-app that lets you plan your day.the easiest way possible.
 ## Audience
-[Anyone whose trying to make small cash fast through simple favors.]
+[Anyone whose trying to get work done effectively.
 ​
 ## Experience
-A user opens the web app and sees a list of favors and he can choose between what favor or task he wants to do
+A user opens the website and is presented with a schedule and the user fills it out with there schedule.
 ​
 # Technical
 ## Models
-[ the user is presented with tasks.]
+-schedule 
+-timer
 ​
 ## Views
-[you see a page with a list of tasks put up by other users for quick cash]
+home page
+tasks fill in
+pre-made schedule
+timer
 ​
 ## Routes
-[]
+get `/`
 ​
 ## Other
 []
