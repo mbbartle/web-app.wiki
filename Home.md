@@ -18,7 +18,10 @@ Pre-made schedule
 Timer
 ​
 ## Routes
-get `/`
+get `/home page`
+get and post `/schedule/:id`
+get and post `/schedule/:id/task/:id`
+
 ​
 ## Other
 []
@@ -28,13 +31,12 @@ get `/`
 [List of tasks needed to be complete before you can start user testing]
 - build landing page 
 - have an idea of all functions and features included in the website.
-- have basic functionality working
+- have basic functionality for schedules; working tasks
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
 - have all features completed and final 
 - put together basic build
-- 
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and launch on a live server]
