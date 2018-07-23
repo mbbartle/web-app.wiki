@@ -1,21 +1,21 @@
 Welcome to the web-app wiki!# My Web App Name is x
-x is a web-app that lets you plan your day.the easiest way possible.
+x is a web-app that lets you plan your day. The easiest way possible.
 ## Audience
-[Anyone whose trying to get work done effectively.
+Anyone who is trying to get work done effectively.
 ​
 ## Experience
-A user opens the website and is presented with a schedule and the user fills it out with there schedule.
+A user opens the website and is presented with a schedule and the user fills it out with their schedule.
 ​
 # Technical
 ## Models
--schedule 
--timer
+- Schedule 
+- Timer
 ​
 ## Views
-home page
-tasks fill in
-pre-made schedule
-timer
+Home page
+Tasks fill in
+Pre-made schedule
+Timer
 ​
 ## Routes
 get `/`
